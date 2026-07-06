@@ -1,9 +1,11 @@
-* [ ] 
-
 <div align="center">
   <h1>🎬 MoodFlix: Context-Aware Hybrid Recommendation Engine</h1>
   <p><i>A full-stack MERN application integrating Alternating Least Squares (ALS) Matrix Factorization with real-time emotional context masking.</i></p>
 </div>
+
+---
+
+![1783349653746](image/README/1783349653746.png)
 
 ---
 
@@ -86,19 +88,19 @@ Historical machine learning predicts what a user likes generally, but it fails t
 
 The engine is trained on the **MovieLens 32M dataset**, requiring heavy preprocessing and chunking techniques to prevent memory overflow during execution.
 
-```mermaid
-pie title MovieLens 32M Rating Distribution (Simulated)
-    "4.0 - 5.0 (Positive)" : 45
-    "3.0 - 3.9 (Mixed)" : 35
-    "2.0 - 2.9 (Negative)" : 15
-    "0.5 - 1.9 (Very Negative)" : 5
-```
+![MovieLens 32M Rating Distribution](assets/rating_distribution.png)
 
 ### Data Pipeline Statistics:
 
 * **Total Ratings:** 31,995,478
 * **Total Movies:** ~87,000 mapped to TMDB IDs
 * **Pipeline Strategy:** 2M-row chunks processed iteratively via Pandas/PySpark.
+
+## 📉 Mood Filtering Impact
+
+By applying our Real-Time Mood Masking on top of the initial ALS candidate pool, we can observe a drastic filtering funnel that isolates perfectly tailored movies:
+
+![Mood Filtering Impact](assets/mood_filtering.png)
 
 ---
 
@@ -108,5 +110,4 @@ pie title MovieLens 32M Rating Distribution (Simulated)
 * **Backend**: Node.js, Express.js, Mongoose.
 * **Database**: MongoDB (NoSQL) for user profiles, interaction states (Watched, Liked).
 * **Machine Learning**: Python, Pandas, PySpark (ALS Matrix Factorization).
-* **External APIs**: TMDB (The Movie Database) for rich media metadata and image hosting.
-# Recommendation-system
+* **External APIs**: TMDB (The Movie Database) for rich media metadata and image hosting
