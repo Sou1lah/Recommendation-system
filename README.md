@@ -7,6 +7,7 @@
 
 ![CineWave Preview](image/README/1783349653746.png)
 
+Link: https://main.recsys-frontend.pages.dev/
 ---
 
 ## 🚀 Getting Started
