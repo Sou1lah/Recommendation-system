@@ -24,7 +24,7 @@ const FavoriteItem = ({media, onRemoved}) => {
 
     if(err) toast.error(err.message);
     if (response){
-      dispatch(removeFavorite({mediaId: media.id}));
+      dispatch(removeFavorite({mediaId: media.intrcutcoid}));
       onRemoved();
       toast.success('Removed from favorite list');
     }
